@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact Honest Pato Youdebo for web development, graphic design and technology services.">
+
+    <meta name="author" content="Honest Pato Youdebo">
+
+    <title>Contact | Honest Pato Youdebo</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html">
+                    <h2>HPY.</h2>
+                </a>
+
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="projects.html">Projects</a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="active">Contact</a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-icons">
+
+                <button id="darkModeBtn" aria-label="Toggle dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- ================= PAGE HEADER ================= -->
+
+        <section class="page-header">
+
+            <div>
+
+                <span>GET IN TOUCH</span>
+
+                <h1>
+                    Contact Me
+                </h1>
+
+                <p>
+                    Have a project, opportunity or question?
+                    I'd love to hear from you.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="contact section">
+
+            <div class="contact-container">
+
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="contact-info">
+
+                    <span class="small-title">
+                        LET'S CONNECT
+                    </span>
+
+                    <h2>
+                        Let's work together.
+                    </h2>
+
+                    <p>
+
+                        Whether you need a website, graphic design,
+                        technology training or have an interesting
+                        project idea, feel free to reach out.
+
+                    </p>
+
+
+                    <div class="contact-details">
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    GitHub
+                                </span>
+
+                                <a href="https://github.com/honestpatoyoudebo-cmyk"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    github.com/honestpatoyoudebo-cmyk
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    LinkedIn
+                                </span>
+
+                                <a href="https://www.linkedin.com/in/honest-pato-youdebo-a343613b8"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Honest Pato Youdebo
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+
+                            <div>
+
+                                <span>
+                                    Location
+                                </span>
+
+                                <p>
+                                    Monrovia, Liberia
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <div class="contact-form-wrapper">
+
+                    <form id="contactForm" novalidate>
+
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                required>
+
+                            <small class="error-message">
+                                Please enter your name.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                required>
+
+                            <small class="error-message">
+                                Please enter a valid email address.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="subject">
+                                Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="What is your message about?"
+                                required>
+
+                            <small class="error-message">
+                                Please enter a subject.
+                            </small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="7"
+                                placeholder="Write your message here..."
+                                required></textarea>
+
+                            <small class="error-message">
+                                Message must contain at least 10 characters.
+                            </small>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="btn primary-btn">
+
+                            <i class="fas fa-paper-plane"></i>
+
+                            Send Message
+
+                        </button>
+
+
+                        <div id="formMessage"></div>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>
+                Honest Pato Youdebo
+            </h3>
+
+            <p>
+                Frontend Developer | Graphic Designer |
+                Software Engineer | Tech Trainer
+            </p>
+
+
+            <div class="social-links">
+
+                <a href="https://www.facebook.com/share/1EYWsP4sgk/?mibextid=wwXIfr"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/honest-pato-youdebo-a343613b8"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="https://github.com/honestpatoyoudebo-cmyk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="https://www.instagram.com/mc_honest_pato"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    <i class="fab fa-instagram"></i>
+
+                </a>
+
+            </div>
+
+
+            <p class="copyright">
+                © 2026 Honest Pato Youdebo. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
